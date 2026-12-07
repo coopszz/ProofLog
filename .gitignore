@@ -1,0 +1,11 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+case_data/
+live_test/
+temp_dataset_build/
+temp_extract/
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,9 @@
+streamlit
+pandas
+faster-whisper
+chromadb
+sentence-transformers
+ollama
+fpdf
+pydantic
+edge-tts
