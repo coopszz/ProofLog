@@ -1,4 +1,4 @@
-# ProofLog: Voice & Text Forensics 🛡️
+# ProofLog 🛡️
 
 **Air-Gapped Vernacular Chat & Voice Forensics Engine (Section 63 BSA Compliant)**
 
@@ -14,7 +14,7 @@ ProofLog is a 100% offline digital forensics triage platform designed to ingest 
 
 ## Quick Start
 ```bash
-git clone [https://github.com/](https://github.com/)<your-username>/prooflog.git
+git clone [https://github.com/coopszz/prooflog.git](https://github.com/coopszz/prooflog.git)
 cd prooflog
 python3 -m venv venv
 source venv/bin/activate
@@ -28,4 +28,3 @@ python -m src.ai_engine
 
 # Launch dashboard
 streamlit run app.py
-```
